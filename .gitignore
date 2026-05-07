@@ -1,0 +1,51 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment folders
+venv/
+.env/
+.env.*
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and local settings
+*.log
+*.sqlite3
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Notebook output
+*.nbconvert.ipynb
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Ignore cached plot images, exported files, and temp files
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# GitHub Actions and local settings
+.vscode/
+
+# Ignore dataset mount path if used from external storage
+/datasets/
